@@ -1,11 +1,41 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<testcase  name= '' description='' author='' version=''>
-<dpl filename='' exectype='runstepbystep' errorhandling='' type='HashDPL' locale=''/>
-<fallback useFallback='true'/>
-<shadowDOM useShadowDOM='true'/>
-<step action='' value='' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0'>
-  <dialect type='sahi'>
-   <accessor type='' value='' selected='true'/>
-</dialect>
-</step>
-</testcase>
+  <testcase name='' description='script generated from Web Designer' author='Goutham_Raj_STELLANTIS@appvance.com' version='webDesigner'>
+    <dpl filename='' exectype='runstepbystep' errorhandling='' type='HashDPL' locale='en_US'></dpl>
+    <fallback useFallback='true'></fallback>
+    <shadowDOM useShadowDOM='true'></shadowDOM>
+    <step action='click' value='' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='0a598237-7066-4456-a3d0-ab1623493913' uiType='base'>
+      <dialect type='sahi'>
+        <accessor type='AbsoluteXPath' value='byXPath(&apos;/html/body/footer&apos;)' selected='true' fallback='true'></accessor>
+        <accessor type='RelativeXPath' value='byXPath(&apos;/html[1]/body[1]/footer[1]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='XPath' value='byXPath(&apos;//footer&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='Attribute' value='custom("footer", {&apos;style&apos;:&apos;background-image: url("https://training.appvance.net/UI/shared_lib/images/logo.png"); background-repeat: no-repeat; background-position: left bottom; background-size: auto; height: 100%;&apos;})' selected='false' fallback='true'></accessor>
+      </dialect>
+    </step>
+    <step action='navigateTo' value='"https://www.google.com/?zx=1797594269713"' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='a60eb737-a809-45dd-aae6-ad4b5059d345' uiType='base'>
+      <dialect type='sahi'>
+        <accessor type='' value='' selected='true' fallback='false'></accessor>
+      </dialect>
+    </step>
+    <step action='setValue' value='"youtube"' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='fab7882c-834a-4e68-8de6-06b4cc167dd3' uiType='base'>
+      <dialect type='sahi'>
+        <accessor type='XPathId' value='byXPath(&apos;//*[@id="ti6dpd"]&apos;)' selected='true' fallback='true'></accessor>
+        <accessor type='AttrClass' value='textarea("gLFyf")' selected='false' fallback='true'></accessor>
+        <accessor type='XPathName' value='byXPath(&apos;//*[@name="q"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='Id' value='textarea("ti6dpd")' selected='false' fallback='true'></accessor>
+        <accessor type='AttrName' value='textarea("q")' selected='false' fallback='true'></accessor>
+        <accessor type='XPathClass' value='byXPath(&apos;//*[@class="gLFyf"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='AbsoluteXPath' value='byXPath(&apos;/html/body/div/div[3]/form/div/div/div/div[2]/div[2]/textarea&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='RelativeXPath' value='byXPath("id(&apos;ti6dpd&apos;)")' selected='false' fallback='true'></accessor>
+        <accessor type='XPath' value='byXPath("//textarea[@id=&apos;ti6dpd&apos;]")' selected='false' fallback='true'></accessor>
+        <accessor type='Attribute' value='textarea({&apos;rows&apos;:&apos;1&apos;})' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;div[class="A8SBwf my5MYe sbfc"] &gt; div[class="RNNXgb"] &gt; div[class="SDkEP"] &gt; div[class="a4bIc"] &gt; textarea[class="gLFyf"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;#ti6dpd&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;textarea[name="q"]&apos;)' selected='false' fallback='true'></accessor>
+      </dialect>
+    </step>
+    <step action='navigateTo' value='"https://www.google.com/search?q=youtube&amp;sca_esv=4c53bbb4b3ebc6c0&amp;sxsrf=AKL5yDhJEKjwIzR_3qOqIYxbt4dWpoaiNQ%3A1797594266466&amp;source=hp&amp;ei=mhwla5uxG92khvcPgYe1iQc&amp;iflsig=AHSINFcAAAAAayUqqvlQDCa8SiU2SWkK3ocHBf6zrvN3&amp;uact=5&amp;oq=youtube&amp;gs_lp=Egdnd3Mtd2l6Igd5b3V0dWJlMgsQLhiABBixAxiDATILEAAYgAQYsQMYgwEyCxAAGIAEGLEDGIMBMgsQABiABBixAxiDATIFEAAYgAQyCxAAGIAEGLEDGIMBMgsQABiABBixAxiDATIIEAAYgAQYsQMyCxAAGIAEGLEDGIMBMgsQABiABBixAxiDAUjaD1AAWPIHcAB4AJABAJgBsAGgAdkGqgEDMC43sAEAuAEDyAEA-AEBmAIHoAKiB5gDAOIDBBgAIF3iAwQYACBe4gMEGAAgX-IDBBgAIGDiAwQYACBh4gMEGAAgYpIHAzAuN6AHmDSyBwMwLje4B6IHwgcFMi01LjLIBzWACAE&amp;sclient=gws-wiz"' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='14072d03-f90e-41ab-95d6-834a8ff946a7' uiType='base'>
+      <dialect type='sahi'>
+        <accessor type='' value='' selected='true' fallback='false'></accessor>
+      </dialect>
+    </step>
+  </testcase>
